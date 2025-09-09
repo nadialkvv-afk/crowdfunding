@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crowdfunding Product Page</title>
+
+  <!-- Шрифт Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- 🔥 Быстрый режим: CDN Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 antialiased font-[Inter]">
+
+  <!-- Верхний фон -->
+  <div class="relative w-full h-64 bg-gradient-to-r from-slate-800 to-slate-600 md:h-72">
+    <div class="absolute inset-0 bg-black/40"></div>
+
+    <!-- Header -->
+    <header class="absolute inset-x-0 top-0">
+      <div class="max-w-5xl mx-auto flex items-center justify-between px-4 py-5 text-white">
+        <a href="#" class="text-2xl font-bold tracking-tight">crowdfund</a>
+
+        <!-- Desktop меню -->
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="#" class="hover:text-teal-300">About</a>
+          <a href="#" class="hover:text-teal-300">Discover</a>
+          <a href="#" class="hover:text-teal-300">Get Started</a>
+        </nav>
+
+        <!-- Mobile кнопка -->
+        <button id="menuBtn" class="md:hidden text-2xl" aria-label="Открыть меню">☰</button>
+      </div>
+
+      <!-- Mobile меню -->
+      <div id="mobileMenu" class="md:hidden hidden absolute inset-x-0 top-16 mx-4 rounded-xl bg-white shadow-lg overflow-hidden">
+        <a class="block px-6 py-4 border-b hover:bg-gray-50" href="#">About</a>
+        <a class="block px-6 py-4 border-b hover:bg-gray-50" href="#">Discover</a>
+        <a class="block px-6 py-4 hover:bg-gray-50" href="#">Get Started</a>
+      </div>
+    </header>
+  </div>
+
+  <!-- Hero карточка -->
+  <main class="relative -mt-20 md:-mt-24 pb-16">
+    <section class="max-w-2xl mx-auto bg-white rounded-2xl shadow-lg px-6 py-8 md:px-10 md:py-10 text-center">
+      <!-- Лого-заглушка -->
+      <div class="mx-auto -mt-14 md:-mt-16 w-14 h-14 rounded-full shadow-lg ring-4 ring-white bg-white flex items-center justify-center text-slate-600 text-sm">
+        Logo
+      </div>
+
+      <h1 class="mt-4 text-2xl md:text-3xl font-bold">
+        Mastercraft Bamboo Monitor Riser
+      </h1>
+      <p class="mt-3 text-gray-600">
+        A beautifully handcrafted monitor stand to reduce neck and eye strain.
+      </p>
+
+      <div class="mt-6 flex items-center justify-center gap-4">
+        <button class="rounded-full bg-teal-600 px-6 py-3 text-white font-medium hover:bg-teal-700">
+          Back this project
+        </button>
+
+        <button class="group flex items-center gap-3 rounded-full border px-4 py-3 hover:bg-gray-50">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-gray-200 group-hover:bg-gray-300">★</span>
+          <span class="hidden sm:inline font-medium text-gray-700">Bookmark</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
